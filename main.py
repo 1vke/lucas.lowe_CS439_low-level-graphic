@@ -83,7 +83,7 @@ def main():
     pygame.init()
 
     screen = pygame.display.set_mode((WIDTH, HEIGHT))
-    pygame.display.set_caption("Low-level Graphic Demo")
+    pygame.display.set_caption("Low-level Graphic Assignment")
 
     triangles = []
     for _ in range(TRIANGLE_COUNT):
